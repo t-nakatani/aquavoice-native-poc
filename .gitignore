@@ -1,0 +1,18 @@
+.build/
+*.xcodeproj/
+DerivedData/
+.DS_Store
+
+# Local diagnostics and recordings
+diagnostics/
+*.wav
+*.jsonl
+*.log
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*api-key*
+*secret*
+*credential*
